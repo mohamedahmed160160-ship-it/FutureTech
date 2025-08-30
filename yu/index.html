@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شركة المستقبل | FutureTech</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* إعدادات عامة */
+    body {
+      margin: 0;
+      font-family: 'Tahoma', sans-serif;
+      direction: rtl;
+      scroll-behavior: smooth;
+      background: #f8f9fa;
+      color: #333;
+    }
+    h1,h2,h3 {
+      margin: 0 0 15px;
+    }
+    a { text-decoration: none; }
+
+    /* الهيدر */
+    header {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    /* القائمة */
+    nav {
+      background: #0a58ca;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffc107; }
+
+    /* قسم البداية */
+    .hero {
+      background: url("https://picsum.photos/1600/800?tech") no-repeat center;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      padding: 150px 20px;
+    }
+    .hero h1 {
+      font-size: 50px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+    .hero p {
+      font-size: 20px;
+      margin: 15px 0;
+    }
+    .hero .btn {
+      background: #ffc107;
+      color: #000;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .hero .btn:hover { background: #ffcd39; }
+
+    /* الحاوية */
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 60px 0;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 30px;
+      color: #0d6efd;
+    }
+
+    /* الخدمات */
+    .services, .portfolio, .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+    .card i {
+      font-size: 40px;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    /* الفريق */
+    .team img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      object-fit: cover;
+    }
+
+    /* التواصل */
+    .contact {
+      background: #0a58ca;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    .contact button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #ffc107;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .contact button:hover { background: #ffcd39; }
+    .social {
+      margin-top: 20px;
+    }
+    .social a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 20px;
+    }
+
+    /* الفوتر */
+    footer {
+      background: #0d6efd;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* استجابة للشاشات الصغيرة */
+    @media(max-width:768px){
+      .hero h1 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>شركة المستقبل FutureTech</h1>
+    <p>حلول مبتكرة | مواقع عصرية | تطبيقات متطورة</p>
+  </header>
+
+  <nav>
+    <a href="#services">خدماتنا</a>
+    <a href="#portfolio">أعمالنا</a>
+    <a href="#team">فريقنا</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+
+  <section class="hero">
+    <h1>نحو المستقبل الرقمي</h1>
+    <p>نساعد شركتك على النمو بأحدث الحلول البرمجية</p>
+    <a href="#contact" class="btn">اطلب عرض الآن</a>
+  </section>
+
+  <section id="services" class="container">
+    <h2>خدماتنا</h2>
+    <div class="services">
+      <div class="card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>تصميم مواقع</h3>
+        <p>مواقع عصرية متجاوبة تلبي احتياجاتك.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>تطوير تطبيقات</h3>
+        <p>تطبيقات iOS وأندرويد باحترافية عالية.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-cloud"></i>
+        <h3>حلول سحابية</h3>
+        <p>خدمات Cloud لزيادة الأمان والمرونة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="container">
+    <h2>أعمالنا السابقة</h2>
+    <div class="portfolio">
+      <div class="card"><img src="https://picsum.photos/400/250?1"><h3>مشروع متجر</h3></div>
+      <div class="card"><img src="https://picsum.photos/400/250?2"><h3>موقع شركة</h3></div>
+      <div class="card"><img src="https://picsum.photos/400/250?3"><h3>تطبيق توصيل</h3></div>
+    </div>
+  </section>
+
+  <section id="team" class="container">
+    <h2>فريقنا</h2>
+    <div class="team">
+      <div class="card">
+        <img src="https://picsum.photos/200/200?4">
+        <h3>أحمد علي</h3>
+        <p>مطور ويب</p>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/200/200?5">
+        <h3>سارة محمد</h3>
+        <p>مصممة UI/UX</p>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/200/200?6">
+        <h3>محمد حسن</h3>
+        <p>مدير مشاريع</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>تواصل معنا</h2>
+    <form>
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea rows="5" placeholder="رسالتك" required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> إرسال</button>
+    </form>
+    <div class="social">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة - شركة المستقبل FutureTech</p>
+  </footer>
+
+</body>
+</html>
